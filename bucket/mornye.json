@@ -1,16 +1,16 @@
 {
-    "version": "5.5.0",
+    "version": "5.5.1",
     "description": "Open-source desktop music player for your personal library",
     "homepage": "https://desktop.mornye.com/",
     "license": "LGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mornyeapp/Mornye-Desktop/releases/download/v5.5.0/Mornye-v5.5.0-windows-x64-portable.zip",
-            "hash": "363db2667f8e9d01b931789ed1a81ad6ae949c6538816e3063b7a780cde2e8e5"
+            "url": "https://github.com/mornyeapp/Mornye-Desktop/releases/download/v5.5.1/Mornye-v5.5.1-windows-x64-portable.zip",
+            "hash": "ff69cd74d01f860aebc426964ac181b41e79f9c9c825b88bb2679f2a9a90bc04"
         },
         "arm64": {
-            "url": "https://github.com/mornyeapp/Mornye-Desktop/releases/download/v5.5.0/Mornye-v5.5.0-windows-arm64-portable.zip",
-            "hash": "9a43cb6ba41d75ab164ec63ede1a511b0d1f88da040de96e89ce0cb3ac8f0fc4"
+            "url": "https://github.com/mornyeapp/Mornye-Desktop/releases/download/v5.5.1/Mornye-v5.5.1-windows-arm64-portable.zip",
+            "hash": "4796585fa9e6d5d43f8a52075fadf2016e984f237bb1b40d5687aabcc1d71f02"
         }
     },
     "bin": "mornye.exe",
