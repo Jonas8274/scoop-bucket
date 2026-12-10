@@ -1,10 +1,10 @@
 {
-    "version": "0.4.63",
+    "version": "0.4.64",
     "description": "Pre-release (beta) channel of Social Stream Ninja: combines live chat from YouTube, Twitch, TikTok and many other platforms into one stream for OBS overlays (desktop app)",
     "homepage": "https://socialstream.ninja/",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/steveseguin/social_stream/releases/download/v0.4.63/socialstreamninja-portable.exe",
-    "hash": "d0550cb479ee125d4be05c75a50079f3392512b799100967130fb0e7c7150c51",
+    "url": "https://github.com/steveseguin/social_stream/releases/download/v0.4.64/socialstreamninja-portable.exe",
+    "hash": "c465fdb97fe9ce7a9f0ef1b6e697adfe5d1f2672e8bb46ab43209c7ad952f908",
     "bin": [
         [
             "socialstreamninja-portable.exe",
